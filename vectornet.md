@@ -1,1 +1,2 @@
-https://github.com/byungsook/vectornet
+  - https://github.com/byungsook/vectornet
+  - https://github.com/bobbens/sketch_simplification
